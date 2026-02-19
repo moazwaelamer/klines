@@ -47,7 +47,7 @@ const Navbar = () => {
   className="relative z-10 flex items-center gap-3"
 >
   <img
-    src="public/images/logo.jpeg"
+    src="/images/logo.jpeg"
     alt="KLINES Logo"
     className="w-8 h-8 object-contain"
   />
